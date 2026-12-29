@@ -8,6 +8,42 @@
     <title>Document</title>
 </head>
 <body>
+<form action="#">
+    <h1>Введение данных</h1>
+    <label for="name">Введите имя:</label>
+    <input id="name" type="text">
+    <br>
+    <label for="email">Введите email:</label>
+    <input id="email" type="email">
+    <br>
+    <label for="password">Введите пароль:</label>
+    <input type="password" name="password" id="password">
+    <fieldset>
+        <legend>Вопросы:</legend>
+        <label for="plus">2+2=?</label>
+        <input id="plus" type="number" value="0" min="0" max="10" step="2">
+        <br>
+        <label for="chernobile">Дата катастрофу в Чернобыле</label>
+        <input type="date" name="chernobile" id="chernobile">
+        <br>
+        <label for="state">Где произошла катастрофа?</label>
+        <select name="state" id="state">
+            <option value="usa">USA</option>
+            <option value="ukraine">Ukraine</option>
+            <option value="cccp">CCCP</option>
+            <option value="poland">Poland</option>
+        </select>
+        <p>Как называлась роковая кнопка?</p>
+        <input type="radio" name="buttonName" value="jk-9" id="jk"><label for="jk">jk-9</label><br>
+        <input type="radio" name="buttonName" value="az-5" id="az"><label for="az">az-5</label><br>
+        <input type="radio" name="buttonName" value="bch-1" id="bch"><label for="bch">bch-1</label><br>
+        <input type="radio" name="buttonName" value="vv-76" id="vv"><label for="vv">vv-76</label><br>
+        <input type="checkbox" name="check" id="check">
+        <label for="check">Я ответил на все вопросы</label>
+        <br>
+        <button type="submit">Отправить на проверку</button>
+    </fieldset>
+</form>
 
 </body>
 </html>
